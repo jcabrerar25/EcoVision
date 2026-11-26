@@ -18,18 +18,6 @@
 
 ## Parte 3. Guion del vídeo
 
-
-### 
-
-El vídeo ha de distingir clarament: 
-• Problema detectat: què succeeix i a qui afecta. 
-• Solució proposada: com funcionaria l’aplicació. 
-• Benefici esperat: què podria millorar. 
-• Mesura del resultat: com comprovaríeu si funciona. 
-• Suport necessari: què necessitaríeu per posar-la a prova.
-
-
-
 ## 1. Escaleta del vídeo
 
 **Proyecto:** EcoVision  
@@ -44,7 +32,6 @@ El vídeo ha de distingir clarament:
 | 3:15 - 4:00 | Riesgos y limitaciones del proyecto | Estefany | Intervención a cámara |
 | 4:00 - 4:30 | Indicadores para comprobar los resultados | Matheus | Intervención a cámara |
 | 4:30 - 5:00 | Cierre, prueba piloto y propuesta de apoyo | Diego | Diapositiva final con EcoVision y las entidades colaboradoras |
-
 
 ## 2. Guion de las intervenciones
 
