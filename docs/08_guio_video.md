@@ -120,7 +120,11 @@ Con EcoVision queremos comprobar si una herramienta digital, combinada con la pa
 | Edición y montaje del vídeo | Matheus |
 | Revisión final y entrega | Estefany y Diego |
 
-## . Fuentes de información consultadas
+## Enlace de la presentación
+
+[Presentación de Ecovision](https://drive.google.com/file/d/1SoeckTmXUAmc9CEXdLXLjCE7EjRdNq_v/view?usp=sharing)
+
+## Fuentes de información consultadas
 
 1. **INS Provençana. Escola Verda.** Información sobre el compromiso ambiental del centro educativo.  
    https://proven.cat/intraweb/index.php/76-linstitut
